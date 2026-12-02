@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DaVinci PAS · Ridgeline Outdoor story</title>
+<meta name="description" content="Concept prototype: how DaVinci PAS (Personal Agent Simulator) finds out why AI shopping agents skip a brand, and fixes it. Illustrative data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#s1" aria-label="DaVinci Commerce, back to start">
+    <img src="assets/davinci-logo.jpg" alt="DaVinci Commerce" height="32">
+  </a>
+  <span class="product-name">PAS <span class="sep">·</span> Personal Agent Simulator</span>
+  <span class="disclaimer">Concept prototype <span class="sep">·</span> illustrative data</span>
+</header>
+
+<main id="story">
+  <!-- 1. The question -->
+  <section class="slide" id="s1" data-title="The question">
+    <div class="wrap s1-grid">
+      <div class="s1-left">
+        <h1 class="rv">A hiker asks an AI agent for a rain jacket.</h1>
+        <p class="lede rv" id="s1-lede"></p>
+        <div class="persona rv" id="persona"></div>
+      </div>
+      <div class="s1-right">
+        <div class="ask rv">
+          <p class="ask-meta" id="ask-meta"></p>
+          <blockquote class="bubble" id="question"></blockquote>
+        </div>
+        <div class="stake rv" id="stake"></div>
+      </div>
+    </div>
+    <p class="hint rv">Scroll, or press the down arrow, to see what the agents said</p>
+  </section>
+
+  <!-- 2. What the agents said -->
+  <section class="slide" id="s2" data-title="What the agents said">
+    <div class="wrap">
+      <h2 class="rv">Ridgeline’s jacket is nowhere to be seen.</h2>
+      <p class="lede rv" id="s2-lede"></p>
+      <div class="agent-grid" id="before-grid"></div>
+    </div>
+  </section>
+
+  <!-- 3. Why Ridgeline lost -->
+  <section class="slide" id="s3" data-title="Why Ridgeline lost">
+    <div class="wrap">
+      <h2 class="rv">Four agents, four different reasons.</h2>
+      <p class="lede rv">PAS gives every loss a reason. Each reason needs a different fix.</p>
+      <div class="reason-grid" id="reason-grid"></div>
+    </div>
+  </section>
+
+  <!-- 4. The fixes -->
+  <section class="slide" id="s4" data-title="The fixes">
+    <div class="wrap">
+      <h2 class="rv">Each reason gets its own fix.</h2>
+      <p class="lede rv">Fixes go out through tools DaVinci already has. When the rival is simply better, PAS says so.</p>
+      <div class="fix-head rv" aria-hidden="true">
+        <span>Reason</span><span>What changed</span><span>Through</span><span>Status</span>
+      </div>
+      <ol class="fix-list" id="fix-list"></ol>
+    </div>
+  </section>
+
+  <!-- 5. Four weeks later -->
+  <section class="slide" id="s5" data-title="Four weeks later">
+    <div class="wrap">
+      <h2 class="rv">Same question, four weeks later.</h2>
+      <p class="lede rv" id="s5-lede"></p>
+      <div class="agent-grid after" id="after-grid"></div>
+      <p class="honest rv">Claude still prefers Northpeak — and that’s fine. Not every loss is a data problem.</p>
+    </div>
+  </section>
+
+  <!-- 6. At scale -->
+  <section class="slide" id="s6" data-title="At scale">
+    <div class="wrap">
+      <h2 class="rv">Across every product and shopper.</h2>
+      <div class="eq rv" id="eq" role="group" aria-label="Win rate equation"></div>
+      <div class="s6-grid">
+        <figure class="chart rv" id="chart-fig">
+          <figcaption class="chart-cap" id="chart-cap"></figcaption>
+          <div class="chart-box" id="chart"></div>
+          <p class="chart-note" id="chart-note"></p>
+        </figure>
+        <aside class="s6-aside">
+          <dl class="callout rv" id="callout"></dl>
+          <div class="cta-block rv">
+            <a class="cta" href="dashboard.html">Open the Ridgeline dashboard →</a>
+            <p class="cta-note">PAS is a module of DaVinci Discovery Insights.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<nav class="progress" aria-label="Story progress">
+  <span class="progress-label" id="progress-label" aria-live="polite">1 / 6 · The question</span>
+  <span class="dots" id="dots"></span>
+  <button class="next" id="next" type="button">Next</button>
+</nav>
+
+<script src="data.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

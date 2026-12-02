@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Agent Simulator · Discovery Insights · DaVinci Commerce</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brandmark" href="#/" aria-label="Personal Agent Simulator home">
+      <img src="assets/davinci-logo.jpg" alt="DaVinci Commerce" class="logo">
+    </a>
+    <nav class="crumbs" aria-label="Product">
+      <span class="crumb-parent">Discovery Insights</span>
+      <span class="crumb-sep" aria-hidden="true">/</span>
+      <a class="crumb-current" href="#/">Personal Agent Simulator</a>
+    </nav>
+    <div class="topbar-right">
+      <div class="switcher">
+        <button type="button" class="switcher-btn" id="brandBtn" aria-haspopup="true" aria-expanded="false">
+          <span class="switcher-avatar" aria-hidden="true">R</span>
+          <span class="switcher-name">Ridgeline Outdoor</span>
+          <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <div class="switcher-menu" id="brandMenu" role="menu" hidden>
+          <div class="switcher-item is-current" role="menuitem">Ridgeline Outdoor<span>Current</span></div>
+          <p class="switcher-note">This prototype has one brand.</p>
+        </div>
+      </div>
+      <span class="week-pill" title="Latest weekly run">Week 20</span>
+      <button type="button" class="linkish" id="restartTour">Restart tour</button>
+    </div>
+  </div>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    Concept prototype for a case study · illustrative data · <a href="index.html">← Back to the story</a>
+  </div>
+</footer>
+
+<div id="tourRing" class="tour-ring" hidden></div>
+<div id="tourPop" class="tour-pop" role="dialog" aria-modal="false" aria-labelledby="tourTitle" hidden></div>
+
+<script src="data.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>
